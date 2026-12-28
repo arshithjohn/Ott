@@ -275,7 +275,7 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/wjeweupwyc/
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd
-#EXTINF:-1 tvg-id="Mr.BeanAnimated.in@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" tvg-country="India" tvg-language="English" group-title="Animation" tvg-type="Entertainment",Mr. Bean
+#EXTINF:-1 tvg-id="Mr.BeanAnimated.in@HD" tvg-logo="https://static.wikia.nocookie.net/mrbean/images/4/47/MrBeanLogo.webp/revision/latest?cb=20260411125549" tvg-country="India" tvg-language="English" group-title="Animation" tvg-type="Entertainment",Mr. Bean
 http://localhost:5350/live/3535.m3u8
 #EXTINF:-1 tvg-id="MusicIndia.in@SD" tvg-logo="https://dtil.tmsimg.com/assets/s143563_ld_h15_aa.png?lock=720x540" tvg-country="India" tvg-language="Hindi" group-title="Music" tvg-type="Music",Music India
 #KODIPROP:inputstream=inputstream.adaptive
@@ -517,3 +517,4 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://vortexsu.azmodz.in/vortextv/serve/proxy/zee5.php?id=0-9-224&u=Stream-star
 #EXTINF:-1 tvg-id="0-9-348" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_ZEST_HD/images/LOGO_HD/LOGO_HD_image.png" tvg-country="India" tvg-language="Hindi" group-title="Lifestyle",Zee Zest HD
 https://vortexsu.azmodz.in/vortextv/serve/proxy/zee5.php?id=0-9-348&u=Stream-star
+xsu.azmodz.in/vortextv/serve/proxy/zee5.php?id=0-9-348&u=Stream-star
